@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1320">
+  <meta name="description" content="Portfólio técnico de Thiago Gabriel: pesquisa computacional independente, Física Computacional, modelagem térmica, inteligência artificial e engenharia de software.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thiago Gabriel — Pesquisa & Engenharia">
+  <meta property="og:description" content="Projetos independentes em Física Computacional, IA aplicada, simulação e engenharia de software.">
+  <meta property="og:locale" content="pt_BR">
+  <title>Thiago Gabriel — Pesquisa & Engenharia</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Thiago Gabriel, início">
+        <span class="brand-mark">TG<span>.</span></span>
+        <span class="brand-copy"><strong>THIAGO GABRIEL</strong><small>PORTFÓLIO TÉCNICO</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#pesquisa">Pesquisa</a><a href="#projetos">Projetos</a><a href="#metodo">Método</a><a href="#contato">Contato</a>
+      </nav>
+      <a class="header-cta" href="https://github.com/THIAGO00199" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Navegação móvel" hidden>
+      <a href="#pesquisa">Pesquisa</a><a href="#projetos">Projetos</a><a href="#metodo">Método</a><a href="#contato">Contato</a>
+      <a href="https://github.com/THIAGO00199" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section-shell" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> PESQUISA INDEPENDENTE · ENGENHARIA</div>
+          <h1>Transformar perguntas difíceis em <em>experimentos verificáveis.</em></h1>
+          <p class="hero-lead">Sou estudante e desenvolvedor independente, interessado em Física Computacional, inteligência artificial aplicada e sistemas complexos. Construo modelos, implemento ferramentas e registro tanto os resultados quanto os limites de cada experimento.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#pesquisa">Explorar pesquisa <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="https://github.com/THIAGO00199" target="_blank" rel="noreferrer">Visitar GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span><i class="meta-line"></i> Paraná, Brasil</span><span><i class="meta-line"></i> Ensino médio · projetos independentes</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustração abstrata de sistemas, ciclos e experimentos">
+          <div class="visual-topline"><span>LAB / NOTEBOOK</span><span>26.11.2026</span></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="orbit-core"><span>τ</span><small>TIME<br>·<br>STATE</small></div>
+          <span class="orbit-label label-a">THERMAL MEMORY</span><span class="orbit-label label-b">COMPUTATIONAL PHYSICS</span><span class="orbit-label label-c">MODEL → TEST</span>
+          <div class="visual-readout"><div><span class="readout-label">FOCO</span><strong>Modelagem & validação</strong></div><div class="readout-status"><span></span> EXPLORATÓRIO</div></div>
+        </div>
+      </div>
+      <div class="container hero-stats">
+        <div><strong>03</strong><span>frentes centrais<br>de pesquisa e construção</span></div>
+        <div><strong>08</strong><span>projetos públicos<br>em destaque</span></div>
+        <div><strong>01</strong><span>princípio constante:<br>documentar limites</span></div>
+      </div>
+    </section>
+
+    <section class="section section-research" id="pesquisa">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-number">01</span> LINHAS DE INVESTIGAÇÃO</div><h2>Onde concentro<br><em>minha curiosidade.</em></h2></div>
+          <p class="section-intro">Três frentes que conectam perguntas físicas, métodos computacionais e implementação prática. Cada uma está em um estágio diferente de maturidade.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card research-featured">
+            <div class="card-top"><span class="card-index">01 / APLICAÇÃO</span><span class="status status-active">EM DESENVOLVIMENTO</span></div>
+            <div class="research-symbol symbol-thermal" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <h3>ATOCIA</h3><p class="card-kicker">Dinâmica térmica & previsão de potência</p>
+            <p>Pesquisa e desenvolvimento de métodos para observar, modelar e antecipar variações de potência e comportamento térmico em sistemas computacionais, com foco de longo prazo em GPUs, clusters de IA e HPC.</p>
+            <div class="mini-metrics"><div><strong>15 s</strong><span>horizonte do ATRP-1</span></div><div><strong>−23,54%</strong><span>MAE vs. persistência · Kalos</span></div><div><strong>−20,92%</strong><span>MAE vs. persistência · Kalos</span></div></div>
+            <p class="fine-print">Resultados de dois holdouts temporais no cluster Kalos. Na transferência zero-shot para Seren, a melhora de MAE foi de 0,88%, com intervalo de confiança incluindo ausência de ganho. Ainda não há demonstração de generalização industrial.</p>
+            <div class="tag-row"><span>Python</span><span>Time series</span><span>Modelos RC</span><span>GPU telemetry</span></div>
+            <a class="text-link" href="https://github.com/THIAGO00199/ATOCIA" target="_blank" rel="noreferrer">Explorar repositório <span>↗</span></a>
+          </article>
+          <article class="research-card">
+            <div class="card-top"><span class="card-index">02 / TEORIA</span><span class="status status-exploratory">EXPLORATÓRIO</span></div>
+            <div class="research-symbol symbol-tdt" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Teoria do Débito Temporal</h3><p class="card-kicker">Irreversibilidade, memória & informação</p>
+            <p>Programa de investigação computacional que explora descrições operacionais de irreversibilidade, memória física e controle em sistemas finitos, com modelos clássicos e quânticos.</p>
+            <div class="note-panel"><span class="note-label">QUESTÃO EM ABERTO</span><p>Definições operacionais consistentes, análise dimensional e previsões que acrescentem algo aos modelos de referência.</p></div>
+            <p class="fine-print">A TDT não é apresentada como lei física estabelecida ou teoria universal validada. Resultados negativos e inconclusivos fazem parte do catálogo.</p>
+            <div class="tag-row"><span>NumPy / SciPy</span><span>Ising</span><span>Open systems</span><span>Thermodynamics</span></div>
+            <a class="text-link" href="https://github.com/THIAGO00199/TDT-Experimentos" target="_blank" rel="noreferrer">Explorar experimentos <span>↗</span></a>
+          </article>
+          <article class="research-card">
+            <div class="card-top"><span class="card-index">03 / SIMULAÇÃO</span><span class="status status-prototype">PROTÓTIPO 0.4</span></div>
+            <div class="research-symbol symbol-city" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            <h3>CidadeViva</h3><p class="card-kicker">Simulação multiagente & sistemas sociais</p>
+            <p>Protótipo de cidade virtual com habitantes fictícios, rotinas, necessidades, memória persistente, relações e experimentos de influência social. Usa regras determinísticas e conversas opcionais com modelo local.</p>
+            <div class="mini-metrics"><div><strong>20</strong><span>habitantes iniciais</span></div><div><strong>SQLite</strong><span>estado persistente</span></div><div><strong>21</strong><span>sprites originais</span></div></div>
+            <p class="fine-print">Os mecanismos sociais são heurísticos e servem à exploração de cenários fictícios; não constituem modelo científico validado nem previsão de populações reais.</p>
+            <div class="tag-row"><span>Python</span><span>FastAPI</span><span>React</span><span>SQLite</span><span>Ollama</span></div>
+            <a class="text-link" href="https://github.com/THIAGO00199/CidadeViva" target="_blank" rel="noreferrer">Explorar repositório <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projects" id="projetos">
+      <div class="container">
+        <div class="section-heading section-heading-compact">
+          <div><div class="eyebrow"><span class="eyebrow-number">02</span> ENGENHARIA DE SOFTWARE</div><h2>Outros projetos,<br><em>outras perguntas.</em></h2></div>
+          <p class="section-intro">Produtos, ferramentas e protótipos que mostram diferentes formas de aplicar programação, automação e IA.</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filtrar projetos">
+          <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">Todos</button>
+          <button class="filter-button" type="button" data-filter="produto" aria-pressed="false">Produtos</button>
+          <button class="filter-button" type="button" data-filter="sistemas" aria-pressed="false">Sistemas & IA</button>
+          <button class="filter-button" type="button" data-filter="ferramentas" aria-pressed="false">Ferramentas</button>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="produto">
+            <div class="project-card-top"><span class="project-type">EDTECH / OPEN SOURCE</span><span class="project-arrow">↗</span></div>
+            <h3>ATENA · RadarEnem</h3><p>Plataforma gratuita e de código aberto para estudo do ENEM, com trilhas de aprendizagem, simulados, ferramentas de redação e um radar de temas baseado em fontes públicas.</p>
+            <div class="tag-row"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Python</span></div>
+            <a href="https://atena.dev.br/" target="_blank" rel="noreferrer" class="project-link">Abrir plataforma <span>↗</span></a><a href="https://github.com/THIAGO00199/RadarEnem" target="_blank" rel="noreferrer" class="project-sub-link">Código-fonte no GitHub</a>
+          </article>
+          <article class="project-card" data-category="produto">
+            <div class="project-card-top"><span class="project-type">WEB APP / PROTÓTIPO</span><span class="project-arrow">↗</span></div>
+            <h3>KL System</h3><p>Base de uma plataforma de agendamentos para negócios que trabalham com hora marcada, com experiência pública de agendamento e recursos iniciais de gestão.</p>
+            <div class="tag-row"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase</span></div>
+            <a href="https://github.com/THIAGO00199/klsystem" target="_blank" rel="noreferrer" class="project-link">Ver repositório <span>↗</span></a>
+            <p class="project-disclaimer">Base inicial de produto; ainda não pronta para uso com dados reais de clientes.</p>
+          </article>
+          <article class="project-card" data-category="sistemas">
+            <div class="project-card-top"><span class="project-type">IA LOCAL / ORQUESTRAÇÃO</span><span class="project-arrow">↗</span></div>
+            <h3>LE BLANC</h3><p>Painel local de personas especializadas que compartilham contexto para discutir engenharia, estratégia, privacidade e infraestrutura. A execução de comandos não é delegada às personas.</p>
+            <div class="tag-row"><span>Python</span><span>Ollama</span><span>LLMs locais</span></div>
+            <a href="https://github.com/THIAGO00199/LE-BLANC" target="_blank" rel="noreferrer" class="project-link">Ver repositório <span>↗</span></a>
+          </article>
+          <article class="project-card" data-category="sistemas">
+            <div class="project-card-top"><span class="project-type">ASSISTENTE LOCAL</span><span class="project-arrow">↗</span></div>
+            <h3>Jarvis Stark</h3><p>Protótipo de assistente local com ponte em Python, painel no navegador, integração opcional de voz e inferência por Ollama.</p>
+            <div class="tag-row"><span>Python</span><span>HTML</span><span>Ollama</span><span>Speech</span></div>
+            <a href="https://github.com/THIAGO00199/Jarvis-Stark" target="_blank" rel="noreferrer" class="project-link">Ver repositório <span>↗</span></a>
+          </article>
+          <article class="project-card" data-category="ferramentas">
+            <div class="project-card-top"><span class="project-type">OTIMIZAÇÃO / CLI</span><span class="project-arrow">↗</span></div>
+            <h3>Albion Optimizer</h3><p>Calculadora em linha de comando para comparar receitas de poções, custos, taxas, retorno de recursos e lucro estimado a partir dos dados informados pelo jogador.</p>
+            <div class="tag-row"><span>Python</span><span>CLI</span><span>Modelagem de custos</span></div>
+            <a href="https://github.com/THIAGO00199/Albion-Optimizer" target="_blank" rel="noreferrer" class="project-link">Ver repositório <span>↗</span></a>
+            <p class="project-disclaimer">Usa preços e premissas inseridos pelo usuário; não consulta o mercado em tempo real.</p>
+          </article>
+        </div>
+        <div class="github-banner"><div><span class="eyebrow">CÓDIGO, EXPERIMENTOS & DOCUMENTAÇÃO</span><h3>O histórico completo está no GitHub.</h3></div><a class="button button-light" href="https://github.com/THIAGO00199" target="_blank" rel="noreferrer">Ver perfil completo <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section section-method" id="metodo">
+      <div class="container method-grid">
+        <div class="method-heading"><div class="eyebrow"><span class="eyebrow-number">03</span> COMO EU TRABALHO</div><h2>Curiosidade com<br><em>rastro verificável.</em></h2><p>Meu objetivo não é apenas produzir uma demonstração convincente. É entender em que condições uma ideia funciona, onde falha e o que ainda precisa ser testado.</p></div>
+        <div class="method-steps">
+          <div class="method-step"><span>01</span><div><h3>Definir a pergunta</h3><p>Especificar o problema, as hipóteses e o que poderia refutá-las.</p></div></div>
+          <div class="method-step"><span>02</span><div><h3>Construir um modelo</h3><p>Implementar uma representação computacional simples e explicável.</p></div></div>
+          <div class="method-step"><span>03</span><div><h3>Comparar com baselines</h3><p>Usar referências convencionais, métricas explícitas e dados separados.</p></div></div>
+          <div class="method-step"><span>04</span><div><h3>Documentar limites</h3><p>Registrar resultados negativos, incertezas, dependências e próximos testes.</p></div></div>
+        </div>
+      </div>
+      <div class="container interests"><span class="interests-label">INTERESSES ATUAIS</span><div class="interest-list"><span>Física Computacional</span><span>Termodinâmica da informação</span><span>Modelagem térmica</span><span>Séries temporais</span><span>IA aplicada</span><span>Sistemas multiagentes</span></div></div>
+    </section>
+
+    <section class="section section-contact" id="contato">
+      <div class="container contact-box">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span> CONTATO & COLABORAÇÃO</div><h2>Boas perguntas ficam melhores <em>em conversa.</em></h2><p>Tenho interesse em trocar ideias, receber críticas técnicas e conhecer oportunidades de aprendizado e colaboração em Física Computacional, pesquisa aplicada e engenharia de software.</p></div>
+        <div class="contact-actions"><a class="button button-primary" href="https://github.com/THIAGO00199" target="_blank" rel="noreferrer">Falar pelo GitHub <span>↗</span></a><button class="button button-outline" id="copy-link" type="button">Copiar link do portfólio <span aria-hidden="true">⧉</span></button><span class="copy-feedback" id="copy-feedback" aria-live="polite"></span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark">TG<span>.</span></span><span class="brand-copy"><strong>THIAGO GABRIEL</strong><small>PORTFÓLIO TÉCNICO</small></span></a>
+      <p>Pesquisa independente · Engenharia de software · Paraná, Brasil</p><span class="footer-date">ATUALIZADO EM 26 NOV 2026</span>
+    </div>
+    <div class="container footer-note">Projetos experimentais e protótipos são identificados como tais. Resultados apresentados incluem suas condições e limitações; não representam validação independente ou prontidão para produção.</div>
+  </footer>
+</body>
+</html>
